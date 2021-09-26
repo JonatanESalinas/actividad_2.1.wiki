@@ -91,6 +91,10 @@ Finalmente, se cierran las dos imágenes, se abre un nuevo archivo de texto y ah
     return 0;
 }
 ```
+Cuando se ejecuta el programa, se imprime el ancho y alto de la imagen en la terminal:
+
+![image](https://user-images.githubusercontent.com/38736789/134826074-797990f7-1942-4019-8460-ebca1d547008.png)
+
 Ahora bien, con el código anterior, se genera un archivo llamado `datos_histograma.txt` en donde se han guardado los valores que serán usados para construir el histograma de cada canal de la imagen a color, y el histograma del canal de la imagen a escala de grises. La imagen original es una fotografía de las montañas Rocallosas en Canadá:
 
 ![rocallosas](https://user-images.githubusercontent.com/38736789/134825888-d78c58ae-7206-4e52-8530-2cadc0ecdb67.png)
