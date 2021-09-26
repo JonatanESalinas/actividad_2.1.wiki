@@ -93,4 +93,18 @@ Finalmente, se cierran las dos imágenes, se abre un nuevo archivo de texto y ah
 ```
 Ahora bien, con el código anterior, se genera un archivo llamado `datos_histograma.txt` en donde se han guardado los valores que serán usados para construir el histograma de cada canal de la imagen a color, y el histograma del canal de la imagen a escala de grises. La imagen original es una fotografía de las montañas Rocallosas en Canadá:
 
+![rocallosas](https://user-images.githubusercontent.com/38736789/134825888-d78c58ae-7206-4e52-8530-2cadc0ecdb67.png)
+
 Esta es la imagen a escala de grises generada con el código anterior:
+
+![rocallosas_prueba](https://user-images.githubusercontent.com/38736789/134825891-eb9138f8-6a90-4d72-ad73-6395c6c56056.png)
+
+Se usó Excel para construir las gráficas de los histogramas, que se presentan a continuación:
+
+![image](https://user-images.githubusercontent.com/38736789/134825921-911f3362-2ae4-43bb-b209-27b1ce57acf6.png)
+
+![image](https://user-images.githubusercontent.com/38736789/134825926-18f9cda9-e328-4f7d-b224-400c58e9c1a6.png)
+
+![image](https://user-images.githubusercontent.com/38736789/134825933-77d3a058-e23f-4c8c-b234-85d32debe02b.png)
+
+![image](https://user-images.githubusercontent.com/38736789/134825934-2118a52a-e29e-4648-855f-b594fbf37a12.png)
